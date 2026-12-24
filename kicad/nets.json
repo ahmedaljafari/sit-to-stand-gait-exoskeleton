@@ -1,0 +1,780 @@
+{
+ "nets": {
+  "24V_IN": [
+   "J1.1",
+   "F1.1"
+  ],
+  "GND": [
+   "J1.2",
+   "C1.2",
+   "D2.2",
+   "C2.2",
+   "U1.3",
+   "U1.5",
+   "D3.2",
+   "C3.2",
+   "C4.2",
+   "U2.1",
+   "C5.2",
+   "C6.2",
+   "D4.1",
+   "U4.2",
+   "J2.3",
+   "R4.2",
+   "C10.2",
+   "D8.3",
+   "U5.4",
+   "U5.5",
+   "U5.9",
+   "U5.10",
+   "U5.14",
+   "J3.4",
+   "C13.2",
+   "C11.2",
+   "C12.2",
+   "C15.2",
+   "U3.1",
+   "U3.15",
+   "U3.38",
+   "U3.39",
+   "C9.2",
+   "SW1.2",
+   "SW2.2",
+   "C7.2",
+   "C8.2",
+   "J9.2",
+   "Q1.2",
+   "R12.2",
+   "U6.2",
+   "U6.3",
+   "Q2.2",
+   "J4.6",
+   "R19.2",
+   "C16.2",
+   "C17.2",
+   "J5.3",
+   "C18.2",
+   "C19.2",
+   "C20.2",
+   "C21.2",
+   "C22.2",
+   "J6.2",
+   "J6.4",
+   "J7.4",
+   "D6.1",
+   "D7.1"
+  ],
+  "24V_F": [
+   "F1.2",
+   "D1.2"
+  ],
+  "+24V": [
+   "D1.1",
+   "C1.1",
+   "D2.1",
+   "C2.1",
+   "U1.1",
+   "J8.1"
+  ],
+  "SW": [
+   "U1.2",
+   "D3.1",
+   "L1.1"
+  ],
+  "+5V": [
+   "U1.4",
+   "L1.2",
+   "C3.1",
+   "C4.1",
+   "U2.3",
+   "BZ1.1",
+   "J4.5"
+  ],
+  "+3V3": [
+   "U2.2",
+   "C5.1",
+   "C6.1",
+   "R1.1",
+   "U4.3",
+   "C10.1",
+   "U5.15",
+   "U5.16",
+   "R6.1",
+   "C15.1",
+   "U3.2",
+   "R2.1",
+   "R3.1",
+   "C7.1",
+   "C8.1",
+   "J9.1",
+   "R10.1",
+   "J5.1",
+   "R27.1",
+   "R28.1",
+   "R29.1",
+   "R30.1",
+   "R31.1"
+  ],
+  "LED_P": [
+   "R1.2",
+   "D4.2"
+  ],
+  "CAN_TX": [
+   "U4.1",
+   "U3.28"
+  ],
+  "CAN_RX": [
+   "U4.4",
+   "U3.27"
+  ],
+  "CANL": [
+   "U4.6",
+   "J2.2",
+   "R5.2",
+   "D8.2"
+  ],
+  "CANH": [
+   "U4.7",
+   "J2.1",
+   "R5.1",
+   "D8.1"
+  ],
+  "CAN_RS": [
+   "U4.8",
+   "R4.1"
+  ],
+  "AVDD": [
+   "U5.1",
+   "U5.3",
+   "J3.1",
+   "R6.2",
+   "C11.1",
+   "C12.1"
+  ],
+  "VBG": [
+   "U5.6",
+   "C13.1"
+  ],
+  "INA_N": [
+   "U5.7",
+   "R8.2",
+   "C14.2"
+  ],
+  "INA_P": [
+   "U5.8",
+   "R7.2",
+   "C14.1"
+  ],
+  "HX_SCK": [
+   "U5.11",
+   "U3.30"
+  ],
+  "HX_DT": [
+   "U5.12",
+   "U3.31"
+  ],
+  "CELL_N": [
+   "J3.2",
+   "R8.1"
+  ],
+  "CELL_P": [
+   "J3.3",
+   "R7.1"
+  ],
+  "EN": [
+   "U3.3",
+   "R2.2",
+   "C9.1",
+   "SW1.1",
+   "J9.5"
+  ],
+  "LIM_SUS": [
+   "U3.4",
+   "R22.2",
+   "C18.1"
+  ],
+  "LIM_JOS": [
+   "U3.5",
+   "R23.2",
+   "C19.1"
+  ],
+  "ACT_IS": [
+   "U3.6",
+   "R20.2",
+   "C16.1"
+  ],
+  "ACT_POZ": [
+   "U3.7",
+   "R21.2",
+   "C17.1"
+  ],
+  "BTN_SUS": [
+   "U3.8",
+   "R24.2",
+   "C20.1"
+  ],
+  "BTN_JOS": [
+   "U3.9",
+   "R25.2",
+   "C21.1"
+  ],
+  "PWM": [
+   "U3.10",
+   "R16.1"
+  ],
+  "DIR": [
+   "U3.11",
+   "R17.1"
+  ],
+  "DRV_EN": [
+   "U3.12",
+   "R18.1"
+  ],
+  "LED_R": [
+   "U3.13",
+   "R15.1"
+  ],
+  "BUZ": [
+   "U3.16",
+   "R13.1"
+  ],
+  "IO0": [
+   "U3.25",
+   "R3.2",
+   "SW2.1",
+   "J9.6"
+  ],
+  "LED_G": [
+   "U3.26",
+   "R14.1"
+  ],
+  "ESTOP_N": [
+   "U3.33",
+   "U6.4",
+   "R10.2"
+  ],
+  "RX": [
+   "U3.34",
+   "J9.4"
+  ],
+  "TX": [
+   "U3.35",
+   "J9.3"
+  ],
+  "K_EN": [
+   "U3.36",
+   "R11.1"
+  ],
+  "BTN_MOD": [
+   "U3.37",
+   "R26.2",
+   "C22.1"
+  ],
+  "ESTOP_24V": [
+   "J8.2",
+   "J10.1",
+   "D5.1",
+   "R9.1"
+  ],
+  "BOB_N": [
+   "J10.2",
+   "D5.2",
+   "Q1.3"
+  ],
+  "K_G": [
+   "Q1.1",
+   "R11.2",
+   "R12.1"
+  ],
+  "OPT_A": [
+   "U6.1",
+   "R9.2"
+  ],
+  "BZ_N": [
+   "BZ1.2",
+   "Q2.3"
+  ],
+  "BZ_B": [
+   "Q2.1",
+   "R13.2"
+  ],
+  "DRV_PWM": [
+   "J4.1",
+   "R16.2"
+  ],
+  "DRV_DIR": [
+   "J4.2",
+   "R17.2"
+  ],
+  "DRV_ENA": [
+   "J4.3",
+   "R18.2",
+   "R19.1"
+  ],
+  "DRV_IS": [
+   "J4.4",
+   "R20.1"
+  ],
+  "POT": [
+   "R21.1",
+   "J5.2"
+  ],
+  "L_SUS": [
+   "R27.2",
+   "R22.1",
+   "J6.1"
+  ],
+  "L_JOS": [
+   "R28.2",
+   "R23.1",
+   "J6.3"
+  ],
+  "B_SUS": [
+   "R29.2",
+   "R24.1",
+   "J7.1"
+  ],
+  "B_JOS": [
+   "R30.2",
+   "R25.1",
+   "J7.2"
+  ],
+  "B_MOD": [
+   "R31.2",
+   "R26.1",
+   "J7.3"
+  ],
+  "LED_GA": [
+   "R14.2",
+   "D6.2"
+  ],
+  "LED_RA": [
+   "R15.2",
+   "D7.2"
+  ]
+ },
+ "fps": {
+  "J1": [
+   "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+   "24V IN"
+  ],
+  "F1": [
+   "Fuse:Fuse_1812_4532Metric",
+   "2A"
+  ],
+  "D1": [
+   "Diode_SMD:D_SMA",
+   "SS34"
+  ],
+  "C1": [
+   "Capacitor_SMD:CP_Elec_8x10",
+   "100uF 50V"
+  ],
+  "D2": [
+   "Diode_SMD:D_SMB",
+   "SMBJ28A"
+  ],
+  "C2": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "U1": [
+   "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+   "LM2596S-5"
+  ],
+  "D3": [
+   "Diode_SMD:D_SMA",
+   "SS34"
+  ],
+  "L1": [
+   "Inductor_SMD:L_Bourns_SRR1260",
+   "68uH"
+  ],
+  "C3": [
+   "Capacitor_SMD:CP_Elec_8x10",
+   "220uF 16V"
+  ],
+  "C4": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "10uF"
+  ],
+  "U2": [
+   "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+   "AMS1117-3.3"
+  ],
+  "C5": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "22uF"
+  ],
+  "C6": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "R1": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "D4": [
+   "LED_SMD:LED_0805_2012Metric",
+   "VERDE"
+  ],
+  "U4": [
+   "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "SN65HVD230"
+  ],
+  "J2": [
+   "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+   "CAN"
+  ],
+  "R4": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "C10": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "R5": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "120"
+  ],
+  "D8": [
+   "Package_TO_SOT_SMD:SOT-23",
+   "NUP2105L"
+  ],
+  "U5": [
+   "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
+   "HX711"
+  ],
+  "J3": [
+   "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",
+   "CELULA E+ A- A+ E-"
+  ],
+  "R7": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "100"
+  ],
+  "R8": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "100"
+  ],
+  "C14": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "C13": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "R6": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10"
+  ],
+  "C11": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "10uF"
+  ],
+  "C12": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "C15": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "U3": [
+   "RF_Module:ESP32-WROOM-32E",
+   "ESP32-WROOM-32E"
+  ],
+  "R2": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "C9": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "1uF"
+  ],
+  "SW1": [
+   "Button_Switch_SMD:SW_SPST_TL3342",
+   "RESET"
+  ],
+  "R3": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "SW2": [
+   "Button_Switch_SMD:SW_SPST_TL3342",
+   "BOOT"
+  ],
+  "C7": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "10uF"
+  ],
+  "C8": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "J9": [
+   "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+   "PROG 3V3 GND TX RX EN IO0"
+  ],
+  "J8": [
+   "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+   "E-STOP NC"
+  ],
+  "J10": [
+   "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+   "BOBINA K1"
+  ],
+  "D5": [
+   "Diode_SMD:D_SMA",
+   "SS34"
+  ],
+  "Q1": [
+   "Package_TO_SOT_SMD:SOT-23",
+   "IRLML0060"
+  ],
+  "R11": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "100"
+  ],
+  "R12": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "U6": [
+   "Package_DIP:SMDIP-4_W9.53mm",
+   "PC817"
+  ],
+  "R9": [
+   "Resistor_SMD:R_1206_3216Metric",
+   "4k7"
+  ],
+  "R10": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "BZ1": [
+   "Buzzer_Beeper:Buzzer_12x9.5RM7.6",
+   "5V activ"
+  ],
+  "Q2": [
+   "Package_TO_SOT_SMD:SOT-23",
+   "MMBT3904"
+  ],
+  "R13": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "J4": [
+   "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-6-5.08_1x06_P5.08mm_Horizontal",
+   "DRV PWM DIR EN IS 5V GND"
+  ],
+  "R16": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "100"
+  ],
+  "R17": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "100"
+  ],
+  "R18": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "100"
+  ],
+  "R19": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "R20": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "C16": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "R21": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "C17": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "J5": [
+   "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
+   "POT 3V3 W GND"
+  ],
+  "R27": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "R22": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "C18": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "R28": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "R23": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "C19": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "R29": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "R24": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "C20": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "R30": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "R25": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "C21": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "R31": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "10k"
+  ],
+  "R26": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "C22": [
+   "Capacitor_SMD:C_0805_2012Metric",
+   "100nF"
+  ],
+  "J6": [
+   "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",
+   "LIMITATOARE"
+  ],
+  "J7": [
+   "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",
+   "BUTOANE"
+  ],
+  "R14": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "D6": [
+   "LED_SMD:LED_0805_2012Metric",
+   "VERDE"
+  ],
+  "R15": [
+   "Resistor_SMD:R_0805_2012Metric",
+   "1k"
+  ],
+  "D7": [
+   "LED_SMD:LED_0805_2012Metric",
+   "ROSU"
+  ]
+ },
+ "uid": {
+  "J1": "1452f25d-73aa-586b-b0b7-71f7912ef65b",
+  "F1": "6828decf-090a-5cef-817f-9fdb3fc97b7c",
+  "D1": "0ca79498-453c-5911-a9ef-5dde4e223fb5",
+  "C1": "a997516d-abaa-528b-8051-b7b6e861e47b",
+  "D2": "a286ecf4-fe9c-5ac4-9326-968e40bad1f8",
+  "C2": "9a83976b-2ac0-5214-85b2-c708a96fbb7c",
+  "U1": "772e6e13-71ee-5118-be6e-e5a774b04671",
+  "D3": "06e93a88-6277-5df2-a1f0-2ac76c168c38",
+  "L1": "092a5a40-8550-5541-bd93-80ed94a09bd8",
+  "C3": "d5ad569e-c94a-5522-957a-a67b232c351e",
+  "C4": "f0c68829-3b8b-573d-83a5-b5dd74627e58",
+  "U2": "ebd36c98-0ab0-5238-8efc-af72d806de49",
+  "C5": "6c292830-63be-5c76-ae68-787003ed2e89",
+  "C6": "dd38d507-07b8-562a-bf62-f4f83da2f02d",
+  "R1": "fe9b19db-db01-55a6-8203-e649933b4c2a",
+  "D4": "c35500b8-f9c3-54de-b938-fefdcdeb9563",
+  "U4": "007db695-8935-5ce8-b560-a94f02b460c8",
+  "J2": "c181baf7-74d1-55ce-8810-fdba0d4d3607",
+  "R4": "182f9d78-fa43-5167-861d-781ca4bed1e3",
+  "C10": "146d84ad-f22b-520d-8cc9-c35e2922f3ef",
+  "R5": "691e3b7a-ac76-5b18-9196-be160f5480f9",
+  "D8": "d8bb388d-b130-5bd0-967d-df402caf5b0b",
+  "U5": "413b41d6-a55b-5763-9f69-e23c808f4160",
+  "J3": "340f5881-41f5-551f-af7d-b512a7fa6b1b",
+  "R7": "33365a63-92be-5979-bbdd-3af85ddf2153",
+  "R8": "3d609de2-9d1a-5212-a570-4b98647e4d2b",
+  "C14": "1d4b42c8-7952-53a7-870f-241e65ec933e",
+  "C13": "b3e785c0-ff09-5982-bcc9-378c50eb4940",
+  "R6": "e9edc0eb-edd1-5679-bf32-db30fc50b4d1",
+  "C11": "3ae75dee-712a-51d6-9cba-14e391ae1368",
+  "C12": "784f8dcd-788b-5d66-bbb7-5ec5d42691b1",
+  "C15": "478a78b2-515d-587c-b722-4eb95de3782f",
+  "U3": "1bea3df1-297e-5ede-ae2f-74713d2a4a6e",
+  "R2": "5e88cb55-6e86-51e9-bca4-12b2e61e4620",
+  "C9": "e21f824f-8c19-52d6-a40a-11454c6a5d7d",
+  "SW1": "83eb0a36-6eeb-51b8-a888-9eae0346a7a5",
+  "R3": "bdb5f44a-432d-55ec-8b5f-1b6e889692c7",
+  "SW2": "9c1e97bf-5766-59ef-82c7-6a7e55282b79",
+  "C7": "dc383d7d-e8eb-5503-b6b4-d58a69121e83",
+  "C8": "d9af6bc2-9a32-5e2f-9eac-74b16b2adb56",
+  "J9": "5840f95a-49f8-5f86-9221-454f7a540ff6",
+  "J8": "d7ca6a92-6a6e-5667-9027-d7f2dda824ed",
+  "J10": "a4dd942a-35bf-564e-9d7a-f7e9ae997207",
+  "D5": "756ac061-6ca7-5e81-b0df-020cfff40803",
+  "Q1": "23907629-e42a-5155-a245-f8544776a2b9",
+  "R11": "7682c700-2ff8-5d4b-923c-9bc955164485",
+  "R12": "5d15b0a4-e658-56e9-acd1-9a8e27148567",
+  "U6": "cdeb8cec-6a6f-5ca1-b995-73f3a71c2d0a",
+  "R9": "02097e81-eb90-5d84-85a5-acf4e8e79591",
+  "R10": "1801ab9b-b32a-524b-b71d-7b19462ad8fa",
+  "BZ1": "3260503c-01ec-5054-916d-8a7f1bb29bf8",
+  "Q2": "343bd9b3-672a-5153-b903-7ebca78eb487",
+  "R13": "a53902d0-b090-5add-9be4-c88337746408",
+  "J4": "5fdcaa93-fb2e-592a-ae4e-87b827044cad",
+  "R16": "df07b882-7131-52bf-a9cb-4a1f8716f3e6",
+  "R17": "a6355f0f-1c9b-5867-af7b-d0321c4b595d",
+  "R18": "625a35d9-7fc7-5d19-84e5-6fbf397a7d2a",
+  "R19": "cbc48105-e4dd-59d6-91d4-b86bccc6a314",
+  "R20": "e23dc3d1-44da-5788-81f8-24a77d9d73ca",
+  "C16": "d60083c1-2ce4-5f92-9b20-87d67ce9648c",
+  "R21": "b5d40e6a-8aa3-5cda-871f-7315c4734894",
+  "C17": "b8efdf23-11ac-5f9a-baf7-f942ed801629",
+  "J5": "722acdcb-2f60-5b1e-8ec8-f7cc2e557464",
+  "R27": "e4f696a2-8129-50f3-9937-7026e1cfb4cb",
+  "R22": "9954e34b-d20c-5ebb-93bc-c1e811cf412e",
+  "C18": "d1f06ef1-2db0-5892-9253-6c026bb826fc",
+  "R28": "553ca0ce-0dd1-569e-9b30-fdff98a57f40",
+  "R23": "c3fa161b-77b4-5493-886d-928729e0514b",
+  "C19": "facbec60-d3a5-5a20-a081-c5986e0ea3d9",
+  "R29": "48bdf718-3153-5898-bcac-272b6661cc09",
+  "R24": "20dfecb6-791b-5bf4-86ff-30bf3da0a444",
+  "C20": "733ec554-5ffc-59ae-bf7d-f650229f7cf5",
+  "R30": "024cd8cd-cff7-57d6-8ae1-a5b20b86a4cb",
+  "R25": "1df67a09-7fc3-5ea1-aaac-d734571c570d",
+  "C21": "6f36f813-935a-5c94-911b-aac3364f74b9",
+  "R31": "a0ad9455-e984-50fa-8258-0d96bb09ca0b",
+  "R26": "3c45b373-7cbf-572f-9cb0-416129ad1ebf",
+  "C22": "f8543b5e-0c8a-5002-bb59-202dc9a8a3d1",
+  "J6": "b31548c5-9eb9-58f5-98ca-f32d645d1c18",
+  "J7": "35ca0a8b-38e2-54d2-8c08-be3f89e50f71",
+  "R14": "1491079f-9d19-5444-9d7d-97325582a653",
+  "D6": "28d735d3-571e-5af1-b2a1-f90b8285cfe0",
+  "R15": "11022dc3-f661-5b47-97a8-4096cef151ae",
+  "D7": "fa0cba71-201b-56e2-9425-484615abbdf3"
+ }
+}

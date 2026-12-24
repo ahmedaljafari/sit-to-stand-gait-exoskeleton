@@ -1,0 +1,11 @@
+pornire: repaus, furca jos                           OK
+Mers ignorat cat timp pacientul sta jos              OK
+Sus: ridicare in curs                                OK
+ridicare terminata, furca sus                        OK
+   amplitudine genunchi 70.3 grade
+mers: amplitudinea genunchiului din OpenSim (70 +/- 3) OK
+Jos in mers: intai se opreste mersul                 OK
+apoi coborare pana la repaus                         OK
+oprire de urgenta: Avarie, pozitie inghetata         OK
+din Avarie nu se iese cu butonul Sus                 OK
+9/9

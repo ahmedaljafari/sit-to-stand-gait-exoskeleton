@@ -1,0 +1,9 @@
+60 kg                              stare 0 cauza 0 hmax 1350.1 mm hfinal 849.9 mm Imax 4.88 A tAvarie -1.00 OK
+90 kg                              stare 0 cauza 0 hmax 1350.1 mm hfinal 849.9 mm Imax 6.69 A tAvarie -1.00 OK
+120 kg                             stare 0 cauza 0 hmax 1350.1 mm hfinal 849.9 mm Imax 8.49 A tAvarie -1.00 OK
+150 kg suprasarcina                stare 4 cauza 2 hmax 875.5 mm hfinal 874.4 mm Imax 8.20 A tAvarie 2.87 OK
+urgenta la 8 s                     stare 4 cauza 1 hmax 1029.0 mm hfinal 1028.0 mm Imax 7.86 A tAvarie 8.00 OK
+exoschelet pornit si oprit         stare 0 cauza 0 hmax 1350.1 mm hfinal 849.9 mm Imax 8.49 A tAvarie -1.00 OK
+pierdere CAN in mers               stare 4 cauza 5 hmax 1350.1 mm hfinal 1349.3 mm Imax 8.49 A tAvarie 24.00 OK
+celula defecta la ridicare         stare 4 cauza 4 hmax 968.2 mm hfinal 967.2 mm Imax 7.70 A tAvarie 6.00 OK
+8/8
