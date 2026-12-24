@@ -63,7 +63,7 @@ def FIG2(*fg):
         c.width=Cm(w+.3); c.vertical_alignment=1; ch[1]+=1
         p=c.paragraphs[0]; p.alignment=AL.CENTER; p.paragraph_format.line_spacing=1; p.add_run().add_picture(os.path.join(F,f),width=Cm(w))
         p=c.add_paragraph(); p.alignment=AL.CENTER; p.paragraph_format.line_spacing=1; p.paragraph_format.space_after=Pt(4); runs(p,f'Fig. {ch[0]}.{ch[1]} {t}')
-VIDEO=('video/simulare_macheta_cirkit.mp4','../video/simulare_macheta_cirkit.mp4')     # (text, adresa); se inlocuieste cu adresa publica
+VIDEO=('github.com/ahmedaljafari/sit-to-stand-gait-exoskeleton','https://github.com/ahmedaljafari/sit-to-stand-gait-exoskeleton#demonstrator-video')     # (text, adresa)
 def LINK(p,txt,url):
     h=OxmlElement('w:hyperlink'); h.set(qn('r:id'),p.part.relate_to(url,'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink',is_external=True))
     q=p.add_run(txt); q.font.underline=True; q.font.color.rgb=RGBColor(5,99,193); h.append(q._r); p._p.append(h)

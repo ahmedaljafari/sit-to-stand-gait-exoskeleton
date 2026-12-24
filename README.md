@@ -10,7 +10,11 @@ A mobile frame lifts a patient (up to 120 kg) from sitting to standing, and an e
 ## Documents
 - [Technical report, English (PDF)](memoriu/Technical_Report_Topic4.pdf)
 - [Memoriu tehnic, română (PDF)](memoriu/Memoriu_tehnic_Tema4_v2.pdf)
-- [Video: Arduino demonstrator simulated in Cirkit Designer (42 s)](video/simulare_macheta_cirkit.mp4)
+
+## Demonstrator video
+The Arduino UNO demonstrator simulated in Cirkit Designer (42 s, captions in Romanian). [Download the MP4](video/simulare_macheta_cirkit.mp4) for full quality.
+
+![Simulation of the Arduino demonstrator](video/simulare_macheta_cirkit.gif)
 
 ## Main results
 | Item | Value |
