@@ -17,9 +17,9 @@ The Arduino UNO demonstrator simulated in Cirkit Designer (42 s, captions in Rom
 ![Simulation of the Arduino demonstrator](video/simulare_macheta_cirkit.gif)
 
 ## Project overview video
-Animated overview of the lift, the actuator force, the gait exercises and the safety stops (76 s, no sound, captions in Romanian). The interface is an animation, not a working application. [Download the MP4](video/prezentare_animata_tema4.mp4).
+Animated overview of the lift, the actuator force, the gait exercises and the safety stops (76 s, no sound, captions in Romanian). The interface is an animation, not a working application. [Download the MP4](https://github.com/ahmedaljafari/sit-to-stand-gait-exoskeleton/raw/main/video/prezentare_animata_tema4.mp4) for full quality.
 
-[![Animated overview of the project](video/prezentare_animata_coperta.jpg)](video/prezentare_animata_tema4.mp4)
+![Animated overview of the project](video/prezentare_animata_tema4.gif)
 
 ## Main results
 | Item | Value |
